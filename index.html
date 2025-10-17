@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate Ui</title>
+
+    <!-- daisy + tailwind cdn -->
+    <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+</head>
+<body>
+    <main>
+        <!-- navbar start -->
+
+        <header>
+             <div class="navbar bg-orange-50 md:px-10 pb-10 pt-4">
+
+                <!-- nav start -->
+  <div class="navbar-start">
+    <button class="btn btn-success btn-sm">Blogs</button>
+  </div>
+  <!-- nav center -->
+  <div class="navbar-center flex justify-center gap-3">
+    <img src="./assets/logo.png" alt="" class="h-9">
+    <h3 class="text-lg font-semibold"> Donate Bangladesh</h3>
+  </div>
+  <div class="navbar-end">
+    <div class="flex justify-center items-center gap-1">
+        <img src="./assets/coin.png" alt="">
+        <h2 class="font-semibold text-gray-600">5000</h2> <h2 class="font-semibold ">DBT</h2>
+    </div>
+  </div>
+</div>
+        </header>
+
+    <!-- ------------------------------
+            navbar end 
+     ------------------------------- -->
+
+
+     <!-------------------
+     main part begin (donation and history)
+     ------------------------>
+    
+     <section class="max-w-screen-lg mx-auto my-16">
+            <!--multiple btn -->
+            <div class="text-center my-4">
+                <button id="donate" class="btn text-white font-bold border-none bg-accent btn-primary shadow-none">Donate</button>
+                <button id="history" class="btn border-none font-bold text-white bg-accent btn-primary shadow-none">History</button>
+
+            </div>
+        <!-- Donation -->
+        <div class="space-y-7 mx-4" id="cards">
+
+            <!-- first cart -->
+             <div id="first-card">
+                <div class="card grid md:grid-cols-2 bg-base-100 shadow-sm">
+                    <figure>
+                        <img class="p-2 min-h-full min-w-full"
+                        src="./assets/noakhali.png"
+                        alt="Movie" />
+                    </figure>
+                    <div class="card-body">
+                         <div class="flex w-32 rounded-sm py-2 px-4 bg-gray-200 items-center gap-1">
+                        <img src="./assets/coin.png" alt="">
+                        <h2 id="crd-1-blnce" class="font-semibold text-gray-600">0</h2> <h2 class="font-semibold ">DBT</h2>
+                        </div>
+                        <h2 class="card-title">Donate for Flood at Noakhali, Bangladesh</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam dolore maiores laborum consequatur consectetur sunt quos et nam accusantium, beatae expedita assumenda omnis molestiae mollitia sapiente harum nisi quidem quod reiciendis voluptates officiis unde ut aliquid a?</p>
+                        <div class="card-actions  " id="modal-1">
+                            <input type="number" name=""  id="donate-input-1" placeholder="Write Donation Amount" class="min-w-full border-gray-300 rounded-lg p-2 ">
+                        <button class="btn border-none bg-accent
+ min-w-full btn-primary shadow-none" id="fst-crd-btn" onclick="my_modal_5.showModal()">Donate</button>
+                            <!-- modal -->
+                             <!-- Open the modal using ID.showModal() method -->
+                        <dialog id="my_modal_5" class="modal modal-bottom sm:modal-middle">
+                        <div class="modal-box">
+                            <h3 class="text-lg font-bold">Hello!</h3>
+                            <p class="py-4">Press ESC key or click the button below to close</p>
+                            <div class="modal-action">
+                            <form method="dialog">
+                                <!-- if there is a button in form, it will close the modal -->
+                                <button class="btn">Close</button>
+                            </form>
+                            </div>
+                        </div>
+                        </dialog>
+                        </div>
+                    </div>
+                </div>
+             </div>
+
+             <!-- second card -->
+               <div id="second-card">
+                <div class="card grid md:grid-cols-2 bg-base-100 shadow-sm">
+                    <figure>
+                        <img class="p-2 min-h-full min-w-full"
+                        src="./assets/noakhali.png"
+                        alt="Movie" />
+                    </figure>
+                    <div class="card-body">
+                         <div class="flex w-32 rounded-sm py-2 px-4 bg-gray-200 items-center gap-1">
+                        <img src="./assets/coin.png" alt="">
+                        <h2 id="crd-2-blnce" class="font-semibold text-gray-600">00</h2> <h2 class="font-semibold ">DBT</h2>
+                        </div>
+                        <h2 class="card-title">Donate for Flood at Noakhali, Bangladesh</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam dolore maiores laborum consequatur consectetur sunt quos et nam accusantium, beatae expedita assumenda omnis molestiae mollitia sapiente harum nisi quidem quod reiciendis voluptates officiis unde ut aliquid a?</p>
+                        <div class="card-actions  " id="modal-2">
+                            <input type="number" name="" id="donate-card-2" placeholder="Write Donation Amount" class="min-w-full border-gray-300 rounded-lg p-2 ">
+                        <button id="scnd-crd-btn" class="btn border-none bg-accent
+ min-w-full btn-primary shadow-none" >Donate</button>
+                           
+                        </div>
+                    </div>
+                </div>
+             </div>
+
+             <!-- third card -->
+
+              <div id="third-card">
+                <div class="card grid md:grid-cols-2 bg-base-100 shadow-sm">
+                    <figure>
+                        <img class="p-2 min-h-full min-w-full"
+                        src="./assets/noakhali.png"
+                        alt="Movie" />
+                    </figure>
+                    <div class="card-body">
+                         <div class="flex w-32 rounded-sm py-2 px-4 bg-gray-200 items-center gap-1">
+                        <img src="./assets/coin.png" alt="">
+                        <h2 id="crd-3-blnce" class="font-semibold text-gray-600">00</h2> <h2 class="font-semibold ">DBT</h2>
+                        </div>
+                        <h2 class="card-title">Donate for Flood at Noakhali, Bangladesh</h2>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ipsam dolore maiores laborum consequatur consectetur sunt quos et nam accusantium, beatae expedita assumenda omnis molestiae mollitia sapiente harum nisi quidem quod reiciendis voluptates officiis unde ut aliquid a?</p>
+                        <div class="card-actions " id="modal-3">
+                            <input type="number" name="" id="donate-card-3" placeholder="Write Donation Amount" class="min-w-full border-gray-300 rounded-lg p-2 ">
+                        <button id="thrd-crd-btn" class="btn border-none bg-accent
+ min-w-full btn-primary shadow-none">Donate</button>
+                        </div>
+                    </div>
+                </div>
+             </div>
+             <!-- card end -->
+        </div>
+        <!-----------------------------------
+         card container end 
+         -------------------------------------->
+
+
+         <!-- Transaction history -->
+
+         <div id="transaction" class=" mx-4 hidden">
+
+            <div class="border-2 p-4 rounded-md border-gray-200 ">
+                <h1>00 Taka is donated for famine at feni</h1>
+                <h2>Date : 12/12/2025</h2>
+            </div>
+            <!-- it will conduct dynamically  -->
+         </div>
+
+
+
+
+     </section>
+    </main>
+
+    
+    <script src="./mainjs/eventFunc.js"></script>
+    <script src="mainjs/utilities.js"></script>
+    <script src="mainjs/main.js"></script>
+</body>
+</html>
